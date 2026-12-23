@@ -33,7 +33,7 @@ random, os, numpy, datasets, tqdm, argparse, json, scipy, math, jsonlines, matpl
 
 Demo
 Please run following commands fron git-bash:
-sh main.sh
+Run .sh files.
 For cross language valindation run following commands fron git-bash:
 sh cross_lan_black_box.sh
 For paraphrasing attack experiments run following commands fron git-bash:
